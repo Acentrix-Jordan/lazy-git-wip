@@ -1,0 +1,19 @@
+#!/bin/bash
+
+# Git workflow helper script
+
+if [ "$1" = "wip" ]; then
+    echo "📝 Adding all changes..."
+    git add .
+    
+    echo "💾 Committing with 'wip' message..."
+    git commit -m 'wip'
+    
+    echo "🚀 Pushing to remote..."
+    git push
+    
+    echo "✅ Done!"
+else
+    echo "Usage: gt wip"
+    echo "This will: git add . && git commit -m 'wip' && git push"
+fi
